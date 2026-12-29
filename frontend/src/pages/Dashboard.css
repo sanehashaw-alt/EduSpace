@@ -1,0 +1,95 @@
+.dashboard-container {
+    padding: 40px 8%;
+    min-height: 80vh;
+}
+
+.dashboard-welcome {
+    background: linear-gradient(135deg, #6d28d9, #a78bfa);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.dashboard-welcome h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard-container h2 {
+    color: #5b21b6;
+    margin-bottom: 20px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+    color: #5b21b6;
+}
+
+.dashboard-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #6d28d9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.dashboard-progress {
+    margin-top: 40px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.progress-bar {
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #7c3aed;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.dashboard-logout {
+    background-color: white;
+    color: #6c3fc5;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.dashboard-logout:hover {
+    background-color: #eee5ff;
+}

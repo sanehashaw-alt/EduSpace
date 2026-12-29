@@ -1,0 +1,142 @@
+.courses-page {
+  min-height: 100vh;
+  padding: 60px 8%;
+  background: #f8f9ff;
+}
+
+.courses-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.courses-header p {
+  color: #7357e8;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.courses-header h1 {
+  color: #25245e;
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.courses-header span {
+  color: #777;
+  font-size: 17px;
+}
+
+.search-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search-container input {
+  width: 60%;
+  max-width: 550px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-container input:focus {
+  border-color: #7357e8;
+}
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filter-container button {
+  padding: 12px 22px;
+  background: white;
+  color: #555;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+}
+
+.filter-container .active-filter {
+  background: #7357e8;
+  color: white;
+  border-color: #7357e8;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.courses-grid .course-card {
+  width: auto;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.course-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.course-level {
+  display: inline-block;
+  background: #eeeaff;
+  color: #7357e8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.courses-grid .course-card h3 {
+  margin: 15px 0;
+}
+
+.courses-grid .course-card p {
+  min-height: 55px;
+}
+
+.view-course-btn {
+  background: #7357e8;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.no-courses {
+  text-align: center;
+  color: #777;
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-container input {
+    width: 100%;
+  }
+
+  .courses-header h1 {
+    font-size: 30px;
+  }
+
+}
